@@ -36,6 +36,7 @@
 
 ## elmt-city
 圖層名稱: 都市
+不可見
 - 子圖層(sublayers)
   - [elmt-accommodation-c](#elmt-accommodation-c)
   - [elmt-amenities-c](#elmt-amenities-c)
@@ -60,6 +61,7 @@
 
 ## elmt-cycling
 圖層名稱: 自行車
+不可見
 - 子圖層(sublayers)
   - [elmt-accommodation-b](#elmt-accommodation-b)
   - [elmt-amenities-b](#elmt-amenities-b)
@@ -87,6 +89,7 @@
 
 ## elmt-mtb
 圖層名稱: 登山自行車
+不可見
 - 子圖層(sublayers)
   - [elmt-accommodation-m](#elmt-accommodation-m)
   - [elmt-amenities-m](#elmt-amenities-m)
@@ -525,6 +528,53 @@
 圖層名稱: 封閉路線
 - 包含類別
   - [hike-no_access](#hike-no_access)
+accommodation
+aerway
+amenities
+barriers
+bike
+bike_paths
+borders
+buildings
+car
+city
+compartments
+contour
+c_routes
+c_s_routes
+emergency
+fuel
+hike
+hike-no_access
+h_routes
+h_s_routes
+huts
+landcover
+landscapefeat
+landscapename
+mast
+mtb
+mtb_routes
+mtb_s_routes
+nobike
+nocity
+nohike
+outdoor
+pt_network
+pubtrans
+restaurants
+settlements
+shops
+sled
+sports
+surveypoint
+toll
+tourism
+track
+track-label
+viewpoint
+waymarks
+waypoint
 # 規則
 
 ## accommodation
