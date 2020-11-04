@@ -1,7 +1,7 @@
 # 圖層
 
+
 ## elmt-hiking
-- 圖層名稱: 登山 
 - 子圖層(sublayers)
   - [elmt-accommodation-h](#elmt-accommodation-h)
   - [elmt-amenities-h](#elmt-amenities-h)
@@ -13,6 +13,7 @@
   - [elmt-contour-c](#elmt-contour-c)
   - [elmt-emergency-h](#elmt-emergency-h)
   - [elmt-hiking-no_access](#elmt-hiking-no_access)
+  - [elmt-hiking-tough](#elmt-hiking-tough)
   - [elmt-h_routes](#elmt-h_routes)
   - [elmt-h_s_routes](#elmt-h_s_routes)
   - [elmt-landcover](#elmt-landcover)
@@ -35,7 +36,6 @@
   - [nocity](#nocity)
 
 ## elmt-city
-- 圖層名稱: 都市
 - 不可見
 - 子圖層(sublayers)
   - [elmt-accommodation-c](#elmt-accommodation-c)
@@ -60,7 +60,6 @@
   - [nohike](#nohike)
 
 ## elmt-cycling
-- 圖層名稱: 自行車
 - 不可見
 - 子圖層(sublayers)
   - [elmt-accommodation-b](#elmt-accommodation-b)
@@ -88,7 +87,6 @@
   - [toll](#toll)
 
 ## elmt-mtb
-- 圖層名稱: 登山自行車
 - 不可見
 - 子圖層(sublayers)
   - [elmt-accommodation-m](#elmt-accommodation-m)
@@ -117,35 +115,30 @@
   - [toll](#toll)
 
 ## elmt-landcover
-- 圖層名稱: 地表圖案
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [landcover](#landcover)
 
 ## elmt-h_routes
-- 圖層名稱: 登山步道
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [h_routes](#h_routes)
 
 ## elmt-h_s_routes
-- 圖層名稱: 建議路線
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [h_s_routes](#h_s_routes)
 
 ## elmt-waymarks
-- 圖層名稱: 路標
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [waymarks](#waymarks)
 
 ## elmt-pt_network
-- 圖層名稱: 大眾運輸
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
@@ -153,35 +146,30 @@
   - [pt_network](#pt_network)
 
 ## elmt-c_routes
-- 圖層名稱: 自行車道
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [c_routes](#c_routes)
 
 ## elmt-c_s_routes
-- 圖層名稱: 建議路線
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [c_s_routes](#c_s_routes)
 
 ## elmt-mtb_routes
-- 圖層名稱: 登山自行車道
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [mtb_routes](#mtb_routes)
 
 ## elmt-mtb_c_routes
-- 圖層名稱: 自行車道
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [c_routes](#c_routes)
 
 ## elmt-mtb_s_routes
-- 圖層名稱: 建議路線
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -189,42 +177,36 @@
   - [mtb_s_routes](#mtb_s_routes)
 
 ## elmt-settlements-h
-- 圖層名稱: 鄉鎮城市名稱
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [settlements](#settlements)
 
 ## elmt-settlements-c
-- 圖層名稱: 鄉鎮城市名稱
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [settlements](#settlements)
 
 ## elmt-settlements-b
-- 圖層名稱: 鄉鎮城市名稱
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [settlements](#settlements)
 
 ## elmt-settlements-m
-- 圖層名稱: 鄉鎮城市名稱
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [settlements](#settlements)
 
 ## elmt-surveypoint-h
-- 圖層名稱: 標石 (基點)
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [surveypoint](#surveypoint)
 
 ## elmt-landscapefeat-h
-- 圖層名稱: 地理景觀特徵
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
@@ -232,14 +214,12 @@
   - [landscapename](#landscapename)
 
 ## elmt-landscapefeat-c
-- 圖層名稱: 地理景觀特徵
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [landscapename](#landscapename)
 
 ## elmt-landscapefeat-b
-- 圖層名稱: 地理景觀特徵
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
@@ -247,7 +227,6 @@
   - [landscapename](#landscapename)
 
 ## elmt-landscapefeat-m
-- 圖層名稱: 地理景觀特徵
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -255,7 +234,6 @@
   - [landscapename](#landscapename)
 
 ## elmt-contour-c
-- 圖層名稱: 等高線
 - 引用於
   - [elmt-hiking](#elmt-hiking)
   - [elmt-city](#elmt-city)
@@ -263,42 +241,36 @@
   - [contour](#contour)
 
 ## elmt-borders-h
-- 圖層名稱: 邊界和特殊區域
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [borders](#borders)
 
 ## elmt-compartments-h
-- 圖層名稱: 林務局林班地
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [compartments](#compartments)
 
 ## elmt-borders-c
-- 圖層名稱: 邊界和特殊區域
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [borders](#borders)
 
 ## elmt-borders-b
-- 圖層名稱: 邊界和特殊區域
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [borders](#borders)
 
 ## elmt-borders-m
-- 圖層名稱: 邊界和特殊區域
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [borders](#borders)
 
 ## elmt-outdoorsports-h
-- 圖層名稱: 戶外與運動
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
@@ -310,7 +282,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-outdoorsports-c
-- 圖層名稱: 戶外與運動
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
@@ -322,7 +293,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-outdoorsports-b
-- 圖層名稱: 戶外與運動
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
@@ -333,7 +303,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-outdoorsports-m
-- 圖層名稱: 戶外與運動
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -344,56 +313,48 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-emergency-h
-- 圖層名稱: 緊急設施
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [emergency](#emergency)
 
 ## elmt-emergency-c
-- 圖層名稱: 緊急設施
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [emergency](#emergency)
 
 ## elmt-emergency-b
-- 圖層名稱: 緊急設施
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [emergency](#emergency)
 
 ## elmt-emergency-m
-- 圖層名稱: 緊急設施
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [emergency](#emergency)
 
 ## elmt-amenities-h
-- 圖層名稱: 公共設施
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [amenities](#amenities)
 
 ## elmt-amenities-c
-- 圖層名稱: 公共設施
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [amenities](#amenities)
 
 ## elmt-amenities-b
-- 圖層名稱: 公共設施
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [amenities](#amenities)
 
 ## elmt-amenities-m
-- 圖層名稱: 公共設施
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -428,35 +389,30 @@
   - [huts](#huts)
 
 ## elmt-restaurants-h
-- 圖層名稱: 餐廳和酒吧
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [restaurants](#restaurants)
 
 ## elmt-restaurants-c
-- 圖層名稱: 餐廳和酒吧
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [restaurants](#restaurants)
 
 ## elmt-restaurants-b
-- 圖層名稱: 餐廳和酒吧
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [restaurants](#restaurants)
 
 ## elmt-restaurants-m
-- 圖層名稱: 餐廳和酒吧
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [restaurants](#restaurants)
 
 ## elmt-shops-h
-- 圖層名稱: 商店與服務
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
@@ -464,7 +420,6 @@
   - [shops](#shops)
 
 ## elmt-shops-c
-- 圖層名稱: 商店與服務
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
@@ -472,7 +427,6 @@
   - [shops](#shops)
 
 ## elmt-shops-b
-- 圖層名稱: 商店與服務
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
@@ -480,7 +434,6 @@
   - [shops](#shops)
 
 ## elmt-shops-m
-- 圖層名稱: 商店與服務
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -488,7 +441,6 @@
   - [shops](#shops)
 
 ## elmt-tourism-h
-- 圖層名稱: 旅遊和人文
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
@@ -496,7 +448,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-tourism-c
-- 圖層名稱: 旅遊和人文
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
@@ -504,7 +455,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-tourism-b
-- 圖層名稱: 旅遊和人文
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
@@ -512,7 +462,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-tourism-m
-- 圖層名稱: 旅遊和人文
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -520,7 +469,6 @@
   - [viewpoint](#viewpoint)
 
 ## elmt-pubtrans-h
-- 圖層名稱: 大眾運輸
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
@@ -528,7 +476,6 @@
   - [pubtrans](#pubtrans)
 
 ## elmt-pubtrans-c
-- 圖層名稱: 大眾運輸
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
@@ -536,7 +483,6 @@
   - [pubtrans](#pubtrans)
 
 ## elmt-pubtrans-b
-- 圖層名稱: 大眾運輸
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
@@ -544,7 +490,6 @@
   - [pubtrans](#pubtrans)
 
 ## elmt-pubtrans-m
-- 圖層名稱: 大眾運輸
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -552,7 +497,6 @@
   - [pubtrans](#pubtrans)
 
 ## elmt-car-h
-- 圖層名稱: 汽車
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
@@ -561,7 +505,6 @@
   - [toll](#toll)
 
 ## elmt-car-c
-- 圖層名稱: 汽車
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
@@ -570,7 +513,6 @@
   - [toll](#toll)
 
 ## elmt-car-b
-- 圖層名稱: 汽車
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
@@ -579,7 +521,6 @@
   - [toll](#toll)
 
 ## elmt-car-m
-- 圖層名稱: 汽車
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
@@ -588,95 +529,91 @@
   - [toll](#toll)
 
 ## elmt-barriers-h
-- 圖層名稱: 障礙物
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [barriers](#barriers)
 
 ## elmt-barriers-c
-- 圖層名稱: 障礙物
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [barriers](#barriers)
 
 ## elmt-barriers-b
-- 圖層名稱: 障礙物
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [barriers](#barriers)
 
 ## elmt-barriers-m
-- 圖層名稱: 障礙物
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [barriers](#barriers)
 
 ## elmt-buildings-h
-- 圖層名稱: 特殊建築物
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [buildings](#buildings)
 
 ## elmt-mast-h
-- 圖層名稱: 基地台
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [mast](#mast)
 
 ## elmt-track
-- 圖層名稱: 航跡
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [track](#track)
 
 ## elmt-track-label
-- 圖層名稱: 航跡名稱
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [track-label](#track-label)
 
 ## elmt-waypoint
-- 圖層名稱: 航點
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [waypoint](#waypoint)
 
 ## elmt-buildings-c
-- 圖層名稱: 特殊建築物
 - 引用於
   - [elmt-city](#elmt-city)
 - 包含類別
   - [buildings](#buildings)
 
 ## elmt-buildings-b
-- 圖層名稱: 特殊建築物
 - 引用於
   - [elmt-cycling](#elmt-cycling)
 - 包含類別
   - [buildings](#buildings)
 
 ## elmt-buildings-m
-- 圖層名稱: 特殊建築物
 - 引用於
   - [elmt-mtb](#elmt-mtb)
 - 包含類別
   - [buildings](#buildings)
 
 ## elmt-hiking-no_access
-- 圖層名稱: 封閉路線
 - 引用於
   - [elmt-hiking](#elmt-hiking)
 - 包含類別
   - [hike-no_access](#hike-no_access)
+
+## elmt-hiking-tough
+- 引用於
+  - [elmt-hiking](#elmt-hiking)
+- 包含類別
+  - [hike-tough](#hike-tough)
+
+===
+
 # 規則
 
 ## accommodation
@@ -892,13 +829,21 @@
 - 引用於
   - [elmt-hiking-no_access](#elmt-hiking-no_access)
 - `["area","none|no"] -> ["tunnel","none|no"] -> ["hike","*","*"] -> ["hike-no_access","access","acc_no"]`
+- `["tunnel","none|no"] -> ["area","none"] -> ["h_routes","highway","footway|path"] -> ["hike-no_access","access","acc_no"]`
 - `["tunnel","none|no"] -> ["area","none"] -> ["highway","*"] -> ["highway","motorway|motorway_link|trunk|trunk_link|primary|primary_link|secondary|secondary_link|tertiary|tertiary_link|unclassified|residential|living_street|road|ford|pedestrian"] -> ["access","acc_no"] -> ["hike-no_access","foot","ft_no|none"]`
 - `["tunnel","none|no"] -> ["area","none"] -> ["highway","*"] -> ["highway","path|footway|steps|bridleway|service|cycleway|track|byway"] -> ["access","acc_no"] -> ["hike-no_access","foot","ft_no|none"]`
+
+## hike-tough
+- 引用於
+  - [elmt-hiking-tough](#elmt-hiking-tough)
+- `["area","none|no"] -> ["tunnel","none|no"] -> ["hike","*","*"] -> ["h_routes","access","destination|private|none"] -> ["hike-tough","trail_visibility|sac_scale","bad|horrible|no|demanding_alpine_hiking|difficult_alpine_hiking"]`
+- `["tunnel","none|no"] -> ["area","none"] -> ["h_routes","highway","footway|path"] -> ["access","destination|private|none"] -> ["hike-tough","trail_visibility|sac_scale","bad|horrible|no|demanding_alpine_hiking|difficult_alpine_hiking"]`
 
 ## h_routes
 - 引用於
   - [elmt-h_routes](#elmt-h_routes)
-- `["area","none|no"] -> ["tunnel","none|no"] -> ["hike","*","*"] -> ["h_routes","access","destination|private|none"] -> [["trail_visibility|sac_scale","bad|horrible|no|demanding_alpine_hiking|difficult_alpine_hiking"],["trail_visibility","excellent|good|intermediate|none"]]`
+- `["area","none|no"] -> ["tunnel","none|no"] -> ["hike","*","*"] -> ["h_routes","access","destination|private|none"] -> [["hike-tough","trail_visibility|sac_scale","bad|horrible|no|demanding_alpine_hiking|difficult_alpine_hiking"],["trail_visibility","excellent|good|intermediate|none"]]`
+- `["tunnel","none|no"] -> ["area","none"] -> ["h_routes","highway","footway|path"] -> [["access","destination|private|none"],["hike-no_access","access","acc_no"]]`
 
 ## h_s_routes
 - 引用於
@@ -1152,3 +1097,4 @@
 - 引用於
   - [elmt-waypoint](#elmt-waypoint)
 - `["waypoint","gpx","wpt"] -> [["sym","Airport"],["sym","AmusementPark"],["sym","Anchor"],["sym","BallPark"],["sym","Bank"],["sym","Bar"],["sym","Beach"],["sym","Bell"],["sym","BikeTrail"],["sym","BlockBlue"],["sym","FlagBlue"],["sym","PinBlue"],["sym","BoatRamp"],["sym","Bowling"],["sym","Bridge"],["sym","Building"],["sym","Campground"],["sym","Car"],["sym","CarRental"],["sym","CarRepair"],["sym","Cemetery"],["sym","Church"],["sym","Civil"],["sym","ControlledArea"],["sym","ConvenienceStore"],["sym","Crossing"],["sym","Dam"],["sym","DangerArea"],["sym","DepartmentStore"],["sym","DrinkingWater"],["sym","DiverDownFlag1"],["sym","DiverDownFlag2"],["sym","FastFood"],["sym","FishingArea"],["sym","FishingFacility"],["sym","FitnessCenter"],["sym","Forest"],["sym","GasStation"],["sym","Geocache"],["sym","GeocacheFound"],["sym","GliderArea"],["sym","GolfCourse"],["sym","BlockGreen"],["sym","FlagGreen"],["sym","PinGreen"],["sym","Horn"],["sym","Airport"],["sym","IceSkating"],["sym","Information"],["sym","CityLarge"],["sym","Light"],["sym","Lodging"],["sym","ManOverboard"],["sym","MedicalFacility"],["sym","CityMedium"],["sym","Mine"],["sym","MovieTheater"],["sym","Museum"],["sym","NavaidAmber"],["sym","NavaidBlack"],["sym","NavaidBlue"],["sym","NavaidGreen"],["sym","NavaidGreenRed"],["sym","NavaidGreenWhite"],["sym","NavaidOrange"],["sym","NavaidRed"],["sym","NavaidRedGreen"],["sym","NavaidRedWhite"],["sym","NavaidViolet"],["sym","NavaidWhite"],["sym","NavaidWhiteGreen"],["sym","NavaidWhiteRed"],["sym","OilField"],["sym","ParachuteArea"],["sym","Park"],["sym","Parking"],["sym","Pharmacy"],["sym","PicnicArea"],["sym","Pizza"],["sym","PoliceStation"],["sym","PostOffice"],["sym","RadioBeacon"],["sym","BlockRed"],["sym","FlagRed"],["sym","PinRed"],["sym","Residence"],["sym","Restaurant"],["sym","RestrictedArea"],["sym","Restroom"],["sym","RVPark"],["sym","ScenicArea"],["sym","School"],["sym","Shipwreck"],["sym","ShoppingCenter"],["sym","ShortTower"],["sym","Shower"],["sym","SkiResort"],["sym","SkullandCrossbones"],["sym","CitySmall"],["sym","Stadium"],["sym","Summit"],["sym","SwimmingArea"],["sym","TallTower"],["sym","Telephone"],["sym","Theater"],["sym","TrailHead"],["sym","Tunnel"],["sym","UltralightArea"],["sym","WaterSkiing"],["sym","WaterSource"],["sym","BWhiteBuoy"],["sym","Zoo"]]`
+
